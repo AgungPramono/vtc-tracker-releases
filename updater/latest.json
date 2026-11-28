@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0-beta.9",
+  "notes": "Pembaruan Garuda Logistics VTC Tracker v1.0.0-beta.9 untuk Windows x64.",
+  "pub_date": "2026-11-28T07:48:19Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcld4OEk5QU90SjBCNWY5NDBLYVQ4OXh2RzdYYkRNeFB6VDdYOS9NTjlvUXB6S2hWUGdPMERISDROUVNIOFh1cWJmVERaV0hKTk03dStmMG9HVllIQ3pVaENYQTJyVmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODUyMDg3CWZpbGU6R2FydWRhIExvZ2lzdGljcyBWVEMgVHJhY2tlcl8xLjAuMC1iZXRhLjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4wLWJldGEuOQppVDJkd0t0SnE0Z283aUVFVGpFNEVoNktWdEd4MFdNWEhOQTUrcnJNQmFySStvZnNCUFM5a1c0RVM4VVZra1g0Qk8yWC95ZXk1TnVCYnRlT0VQUWFDUT09Cg==",
+      "url": "https://github.com/AgungPramono/vtc-tracker-releases/releases/download/v1.0.0-beta.9/Garuda.Logistics.VTC.Tracker_1.0.0-beta.9_x64-setup.exe"
+    }
+  }
+}
