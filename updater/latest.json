@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0-rc.18",
-  "notes": "Pembaruan Garuda Logistics VTC Tracker v1.0.0-rc.18 untuk Windows x64.",
-  "pub_date": "2026-12-13T13:48:22Z",
+  "version": "1.0.0-rc.19",
+  "notes": "Pembaruan Garuda Logistics VTC Tracker v1.0.0-rc.19 untuk Windows x64.",
+  "pub_date": "2026-12-23T10:11:56Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcld4OEk5QU90Snlad2RLODJraHQ4dC9mMnNodUhhcmQ4eGpqTjNzdEovZ1k2ZFhoRzl0SFRVSFlnWm0zVDU1REdnSkI2anVYZTdKY0ZWK3BXaGR1U2xUZlJCYUJmOFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTY5Njk0CWZpbGU6R2FydWRhIExvZ2lzdGljcyBWVEMgVHJhY2tlcl8xLjAuMC1yYy4xOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjAtcmMuMTgKYjJvR3NIREhQNzRSdHk1S2pOVmNPTjk3SUorNnd5Y29YbldYc3plRXRZRHcrSGVuZ2lqYzh1amZNZi9kNmlkQXcxZ25zamFxZnVhWEZtai96aC9SQlE9PQo=",
-      "url": "https://github.com/AgungPramono/vtc-tracker-releases/releases/download/v1.0.0-rc.18/Garuda.Logistics.VTC.Tracker_1.0.0-rc.18_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRcld4OEk5QU90SjZ2NjNoS3B0dzZUMUc5WThoMUNzWnU0MnNnMEtGWkFsY3AyY1g5V09UNXF6NUdwdnkxL3VpaS91ZjVTaTdvUm1tMDhNTnBOa285MDR1YU9GYjIvbXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDIwNzA0CWZpbGU6R2FydWRhIExvZ2lzdGljcyBWVEMgVHJhY2tlcl8xLjAuMC1yYy4xOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjAtcmMuMTkKK1g4ajlUMUdJZG9IdXJLY0xUSW5tWVk5MDNVbjNVN3YzQWZ5dG84RmdhYW92UENTZXJpVmxsdW1tNldFTzl0ZnA1UlgwcnJMTkk5RDBVTHFQWlJCREE9PQo=",
+      "url": "https://github.com/AgungPramono/vtc-tracker-releases/releases/download/v1.0.0-rc.19/Garuda.Logistics.VTC.Tracker_1.0.0-rc.19_x64-setup.exe"
     }
   }
 }
